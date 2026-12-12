@@ -1,0 +1,13 @@
+body {
+  font-family: sans-serif;
+  background-color: #f4f4f4;
+  margin: 2rem;
+}
+
+.error {
+  color: #ff5733;
+}
+
+.correcto {
+  color: #4caf50;
+}

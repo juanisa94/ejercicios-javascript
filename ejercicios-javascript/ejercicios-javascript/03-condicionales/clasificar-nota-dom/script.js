@@ -1,0 +1,14 @@
+// Ejercicio: Clasificar una nota (con DOM)
+//
+// Enunciado:
+// Dado un input con una nota y un párrafo para el resultado:
+//
+// 1. Lee el valor del input y conviértelo a número con `parseInt`.
+// 2. Si no es un número (`isNaN`), escribe un aviso en el párrafo y añade la clase `error`.
+// 3. Si es 9 o más → `Excelente`; si es 5 o más → `Aprobado`; si es menos de 5 → `Suspendido` (con la clase `error`).
+// 4. Define en el CSS las clases `.error` y `.correcto`.
+//
+// Conceptos: getElementById, .value, .textContent, parseInt e isNaN, classList.add, Validar antes de clasificar
+//
+// Escribe aquí tu solución:
+

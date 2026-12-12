@@ -1,0 +1,23 @@
+body {
+  font-family: sans-serif;
+  background-color: #f4f4f4;
+  margin: 2rem;
+}
+
+.tarjeta {
+  border: 1px solid #999;
+  margin: 8px 0;
+  padding: 8px;
+}
+
+.cambioColor {
+  background-color: #ff5733;
+  color: white;
+  padding: 10px;
+}
+
+.otroColor {
+  background-color: #4caf50;
+  color: aliceblue;
+  padding: 23px;
+}

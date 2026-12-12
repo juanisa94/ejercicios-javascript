@@ -1,16 +1,13 @@
-// Ejercicio: reserva de hotel
-// Enunciado: calcular el total de una reserva con tasa turística fija de 2 € por noche.
-// Conceptos: const, let, operadores, template strings
-console.log("-------------------ejercicio--------------------------------------")
-
-const TASA = 2
-let huesped = "Juan"
-let noche = 3
-let precioNoche = 80
-
-let costeNoche = noche*precioNoche
-let totalTasa = noche*TASA
-let totalReserva = costeNoche + totalTasa
-
-console.log(`La reserva de ${huesped} es: ${noche} noches, por ${totalReserva} €. `)
+// Ejercicio: Propina en un restaurante
+//
+// Enunciado:
+// En un restaurante la cuenta es de 47.8 € y se deja una propina del 10 %.
+//
+// 1. Calcula la propina y el total (cuenta más propina).
+// 2. Muestra con un template string y `toFixed(2)`: `Propina: X € | Total: Y €`.
+// 3. Muestra con `console.log` el `typeof` del total sin `toFixed` y el `typeof` del total con `toFixed(2)`.
+//
+// Conceptos: toFixed, typeof, Porcentajes, Un + con texto concatena en vez de sumar
+//
+// Escribe aquí tu solución:
 
