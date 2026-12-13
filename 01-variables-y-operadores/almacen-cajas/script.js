@@ -13,5 +13,15 @@
 //
 // Conceptos: const y let, Math.floor, Operador resto %, Math.ceil, Template strings
 //
-// Escribe aquí tu solución:
+// La solución:
+
+let unidadess = 250
+const capacCaja = 12
+let cajasLlenas = Math.floor(unidadess/capacCaja)
+let unidadesSueltas = unidadess%capacCaja
+let cajasNecesarias = Math.ceil(unidadess/capacCaja)
+console.log(`Con ${unidadess} unidades y una capacidad de ${capacCaja} unidades por caja se obtinen: ${cajasLlenas} cajas llenas y 
+${unidadesSueltas} unidades sueltas.`)
+
+console.log(`Necesitas en total ${cajasNecesarias} cajas.`)
 
