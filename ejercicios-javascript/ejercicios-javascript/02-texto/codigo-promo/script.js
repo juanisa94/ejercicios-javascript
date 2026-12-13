@@ -17,5 +17,15 @@
 //
 // Conceptos: length, trim(), toUpperCase(), includes() (distingue mayúsculas y minúsculas), Encadenar métodos
 //
-// Escribe aquí tu solución:
+// La solución:
 
+let codigo = "  promo-verano  ";
+
+console.log(codigo.length);
+console.log(codigo.trim());
+console.log(codigo.trim().length);
+console.log(codigo.trim().toUpperCase());
+console.log(codigo.trim().includes("verano"));
+console.log(codigo.trim().includes("VERANO"));
+
+console.log(`Código: ${codigo.trim().toUpperCase()}`);
