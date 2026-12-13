@@ -14,5 +14,13 @@
 //
 // Conceptos: Operadores de asignación +=, -=, Incremento y decremento ++, --, Seguir el valor de una variable paso a paso
 //
-// Escribe aquí tu solución:
+// La solución:
 
+let plazasLibres = 40;
+
+console.log(plazasLibres += 12) // Entran 12 coches
+console.log(plazasLibres -= 1)  // Sale 1 coche
+console.log(plazasLibres += 5)  // Entran 5 coches más
+console.log(plazasLibres -= 3)  // Salen 3 coches
+
+console.log(`Quedan ${plazasLibres} plazas libres.`)
