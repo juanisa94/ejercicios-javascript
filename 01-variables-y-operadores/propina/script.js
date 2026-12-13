@@ -9,5 +9,13 @@
 //
 // Conceptos: toFixed, typeof, Porcentajes, Un + con texto concatena en vez de sumar
 //
-// Escribe aquí tu solución:
+// La solución:
 
+let cuenta = 47.8;
+const propina = 10;
+let restpropina = cuenta * propina / 100
+let totalcuenta = cuenta + restpropina
+
+console.log(`La propina sera de ${restpropina} € quedando la cuenta en ${totalcuenta.toFixed(2)} €`)
+console.log(`La propina sera de ${typeof restpropina} quedando en la cuenta ${typeof totalcuenta.toFixed(2)}`)
+console.log(typeof totalcuenta)
