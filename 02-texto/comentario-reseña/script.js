@@ -17,3 +17,4 @@ let comentarioArreglado = comentario.replace("malo", "bueno").replace("malo", "b
 let vistaPrevia = comentarioArreglado.slice(0, 20)
 console.log(comentarioArreglado)
 console.log(`${vistaPrevia} + ...`)
+console.log(comentario)
