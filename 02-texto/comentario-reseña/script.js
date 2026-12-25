@@ -13,8 +13,13 @@
 // Escribe aquí tu solución:
 
 let comentario = "El producto es malo, muy malo. Envío rápido."
-let comentarioArreglado = comentario.replace("malo", "bueno").replace("malo", "bueno")
-let vistaPrevia = comentarioArreglado.slice(0, 20)
+let comentarioArreglado = comentario.replace("malo", "bueno")
+let comentarioArregladoall = comentario.replaceAll("malo", "bueno")
+let vistaPrevia = comentario.slice(0, 20)
 console.log(comentarioArreglado)
-console.log(`${vistaPrevia} + ...`)
+console.log(comentarioArregladoall)
+console.log(`${vistaPrevia}...`)
 console.log(comentario)
+
+//¿Qué pasa si reemplazamos "malo" por "bueno" solo una vez?
+// Solo reemplaza la primera ocurrencia de "malo" por "bueno".

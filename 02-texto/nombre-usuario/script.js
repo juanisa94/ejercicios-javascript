@@ -18,7 +18,7 @@ let nombre = "Lucas"
 let apellido = "Ferrer"
 let anoNacimineto = 1998
 
-let nombreUsuario = nombre.toLowerCase().slice(0,-4) + apellido.toLowerCase() + anoNacimineto.toString().slice(-2)
+let nombreUsuario = nombre.toLowerCase().slice(0, 1) + apellido.toLowerCase() + anoNacimineto.toString().slice(-2)
 let longitud = nombreUsuario.length
 
 console.log(`Bienvenido, ${nombre.toUpperCase()}. Tu usuario es ${nombreUsuario}, con una logintud de ${longitud} caratéres.`)
