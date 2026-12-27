@@ -16,6 +16,7 @@ let esSocio = false
 let tieneInvitacion = true
 let estaSancionado = true
 
+
 if (esSocio || tieneInvitacion && !estaSancionado){
     console.log(`Acceso permitido`)
 }else{
