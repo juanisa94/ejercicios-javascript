@@ -30,7 +30,6 @@ else if (notaEvaluar >= 5){
 else{
     resultadosEvaluar.textContent = "Suspenso"
     resultadosEvaluar.classList.add("error") 
-
 }     
 
 
