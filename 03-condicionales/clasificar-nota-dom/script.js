@@ -11,4 +11,33 @@
 // Conceptos: getElementById, .value, .textContent, parseInt e isNaN, classList.add, Validar antes de clasificar
 //
 // Escribe aquí tu solución:
+let notaEvaluar = parseInt(document.getElementById("nota2").value)
+let resultadosEvaluar = (document.getElementById("resultados2"))
+
+if(isNaN(notaEvaluar)){
+    let error = "Por favor introduce una nota correcta"
+    resultadosEvaluar.textContent = error
+    resultadosEvaluar.classList.add("error")
+}
+else if (notaEvaluar >= 9 ){
+    resultadosEvaluar.textContent = "Excelente"
+    resultadosEvaluar.classList.add("correcto")
+}
+else if (notaEvaluar >= 5){
+    resultadosEvaluar.textContent = "Aprobado"
+    resultadosEvaluar.classList.add("correcto")
+}
+else{
+    resultadosEvaluar.textContent = "Suspenso"
+    resultadosEvaluar.classList.add("error") 
+
+}     
+
+
+
+
+
+
+
+
 
