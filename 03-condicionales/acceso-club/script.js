@@ -12,6 +12,12 @@
 //
 // Escribe aquí tu solución:
 
+let esSocio = false
+let tieneInvitacion = true
+let estaSancionado = true
 
-
-  
+if (esSocio || tieneInvitacion && !estaSancionado){
+    console.log(`Acceso permitido`)
+}else{
+    console.log(`Acceso denegado`)
+}
