@@ -9,6 +9,9 @@
 // 4. Define en el CSS las clases `.error` y `.correcto`.
 //
 // Conceptos: getElementById, .value, .textContent, parseInt e isNaN, classList.add, Validar antes de clasificar
+// por que se usa value en lugar de innerHTML para obtener el valor del input? Porque value es la propiedad que contiene el
+//  valor actual del input, mientras que innerHTML se utiliza para obtener o establecer el contenido HTML de un elemento
+// . En este caso, queremos obtener el valor ingresado por el usuario en el input, por lo que usamos value.
 //
 // Escribe aquí tu solución:
 let notaEvaluar = parseInt(document.getElementById("nota2").value)

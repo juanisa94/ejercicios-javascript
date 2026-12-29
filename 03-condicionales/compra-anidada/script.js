@@ -12,3 +12,16 @@
 //
 // Escribe aquí tu solución:
 
+let hayStock = true
+let saldo    = 20
+let precio   = 40
+
+if (hayStock && saldo >= precio){
+    console.log(`Compra realizada.`)
+}
+else if (hayStock && saldo < precio){
+    console.log(`No tienes saldo suficiente.`)
+}    
+else{
+    console.log(`No hay Stock.`)
+}
