@@ -11,3 +11,12 @@
 //
 // Escribe aquí tu solución:
 
+let puntos = 59.9
+
+if (puntos >= 90){
+    console.log(`Nivel Oro`)
+}else if(puntos >= 60 && puntos < 90 ){
+    console.log(`Nivel plata`)
+}else{
+    console.log(`Nivel bronce`)
+}
