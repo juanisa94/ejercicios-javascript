@@ -10,3 +10,11 @@
 //
 // Escribe aquí tu solución:
 
+let saldo = 66.99999999
+let precio = 67
+
+if (saldo >= precio){
+    console.log(`Compra realizada`)
+}else{
+    console.log(`Saldo insuficiente`)
+}
