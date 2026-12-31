@@ -20,3 +20,18 @@
 //
 // Escribe aquí tu solución:
 
+let premio = 2;
+
+switch (premio) {
+  case 1: 
+    console.log("Oro");
+    break;
+  case 2: 
+    console.log("Plata");
+    break;
+  case 3: 
+    console.log("Bronce"); 
+    break;
+  default: 
+    console.log("Sin medalla");
+}

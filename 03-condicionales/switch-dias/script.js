@@ -14,8 +14,7 @@
 //
 // Escribe aquí tu solución:
 
-
-let dia = 2
+let dia = parseInt(prompt("Introduce un número del 1 al 5 para el día de la semana:")) 
 
 switch(dia){
     case 1:
@@ -25,7 +24,7 @@ switch(dia){
         console.log(`Martes`)
         break
     case 3:
-        console.log(`Miércoles`)            
+        console.log(`Miércoles`)
         break
     case 4:
         console.log(`Jueves`)
@@ -34,6 +33,8 @@ switch(dia){
         console.log(`Viernes`)
         break
     default:
-        console.log(`Día no válido`)
+        console.log(`Día no válido`)    
+}
 
-}   
+
+
