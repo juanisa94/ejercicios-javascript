@@ -20,7 +20,7 @@
 //
 // Escribe aquí tu solución:
 
-let premio = 2;
+let premio = 0;
 
 switch (premio) {
   case 1: 
